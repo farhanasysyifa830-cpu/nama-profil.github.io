@@ -1,0 +1,16 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "src\\BuatTabel.java\\src",
+        "src\\BuatTabel.java\\src\\java\\src"
+    ],
+    "java.project.referencedLibraries": {
+        "include": [
+            "c:\\mysql-connector-java-8.0.18.jar"
+        ],
+        "exclude": [
+            "c:\\mysql-connector-java-8.0.18.jar"
+        ]
+    },
+    "java.debug.settings.onBuildFailureProceed": true
+}
