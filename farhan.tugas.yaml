@@ -1,0 +1,7 @@
+echo "# farhan.tugas" >> README.md
+git init
+git and .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/farhanasysyifa830-cpu/farhan.tugas.git
+git push -u origin main
